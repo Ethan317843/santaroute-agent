@@ -1,0 +1,2 @@
+# Only needed to run/register the agent; local tests are stdlib-only.
+uagents>=0.22
