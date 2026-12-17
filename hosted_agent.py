@@ -3,8 +3,6 @@ Paste this whole file into an Agentverse hosted agent (blank agent),
 name it "SantaRoute Agent", then Start it. It implements the Agent Chat
 Protocol so ASI:One can discover and chat with it.
 """
-from __future__ import annotations
-
 import itertools
 import math
 import re

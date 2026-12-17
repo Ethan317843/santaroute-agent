@@ -40,11 +40,13 @@ keep it stable and private. `AGENT_SLA_SECONDS=15`; the agent sends an
 immediate `ChatAcknowledgement`, then a structured reply guarded by
 `asyncio.wait_for`.
 
-## Proof (fill in after registration)
+## Proof
 
-- Agentverse agent address: `agent1q...` _(TODO)_
-- ASI:One direct link: https://asi1.ai/ai/<handle> _(TODO)_
-- Example prompt: see above.
+- Agentverse agent address: `agent1qfll4gmrr3arjng8guq9x5p6psfxqamhl382ewt0wmwp33yvemth734k62j`
+- Agentverse profile: https://agentverse.ai/agents/details/agent1qfll4gmrr3arjng8guq9x5p6psfxqamhl382ewt0wmwp33yvemth734k62j/profile
+- ASI:One direct link: https://asi1.ai/ai/agent1qfll4gmrr3arjng8guq9x5p6psfxqamhl382ewt0wmwp33yvemth734k62j (@santaroute-agent)
+- Example prompt: see above. Verified reply: Home → Bob → Alice → Carol,
+  16.0 km, estimated $18.80 against a $60 budget.
 
 ## Files
 
